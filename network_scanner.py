@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Find responding IPv4 devices and collect identification clues on Ubuntu."""
 
 import argparse
@@ -47,7 +46,6 @@ def load_vendors():
 
 
 def web_title(sock, ip, port):
-    # Reuse the successful probe so identification adds no TCP attempts.
     conn = http.client.HTTPConnection(ip, port, timeout=1)
     try:
         sock.settimeout(1)
